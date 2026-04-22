@@ -1,0 +1,13 @@
+Enter number of students: 2
+
+STUDENT 1
+Student name: Ram
+Math: 78
+Science: 89
+English: 92
+
+STUDENT 2
+Student name: Hema
+Math: 98
+Science: 89
+English: 87
